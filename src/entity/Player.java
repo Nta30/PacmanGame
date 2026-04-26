@@ -18,9 +18,7 @@ public class Player extends Entity {
     public int deathAngle = 0;
 
     // Cat colors
-    static final Color CAT_BODY = new Color(255, 165, 0);   // orange
-    static final Color CAT_EAR  = new Color(255, 130, 60);
-    static final Color CAT_INNER = new Color(255, 192, 203); // pink inner ear
+    static final Color PACMAN_BODY = new Color(255, 165, 0);   // orange
 
     public Player(GamePanel gp, KeyHandler keyH) {
         super(gp);
@@ -118,7 +116,7 @@ public class Player extends Entity {
         if (deathAnimation) {
             int arcAngle = 360 - deathAngle;
             if (arcAngle > 0) {
-                g2d.setColor(CAT_BODY);
+                g2d.setColor(PACMAN_BODY);
                 g2d.fillArc(ox, oy, size, size, 90 + deathAngle / 2, arcAngle);
             }
             return;
@@ -136,7 +134,7 @@ public class Player extends Entity {
         int arcAngle = 360 - 2 * mouthAngle;
 
         // Body (Pacman arc shape in cat color)
-        g2d.setColor(CAT_BODY);
+        g2d.setColor(PACMAN_BODY);
         g2d.fillArc(ox, oy, size, size, startAngle, arcAngle);
 
         // P1 indicator in 2P mode
