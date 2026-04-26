@@ -1,6 +1,6 @@
-# 🎮 Pacman Game (CatWomen) - 2D Java Game
+# 🎮 Pacman Game - 2D Java Game
 
-Đây là một tựa game 2D kinh điển Pacman được viết hoàn toàn bằng **Java**, kết hợp thêm các tính năng hiện đại như chế độ nhiều người chơi (2-Player), tích hợp thuật toán tìm đường (A*), và hệ thống âm thanh, hình ảnh được đầu tư kỹ lưỡng mang chủ đề CatWomen.
+Đây là một tựa game 2D kinh điển Pacman được viết hoàn toàn bằng **Java**, kết hợp thêm các tính năng hiện đại như chế độ nhiều người chơi (2-Player), tích hợp thuật toán tìm đường (A*), và hệ thống âm thanh, hình ảnh được đầu tư kỹ lưỡng.
 
 ## ✨ Các tính năng nổi bật
 - **Chế độ chơi đa dạng:**
