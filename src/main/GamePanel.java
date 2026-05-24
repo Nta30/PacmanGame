@@ -282,8 +282,8 @@ public class GamePanel extends JPanel implements Runnable {
     }
 
     private void checkDotEating() {
-        if (!player.isAtGridPosition()) return;
-        int col = player.gridX, row = player.gridY;
+        int col = (player.worldX + tileSize / 2) / tileSize;
+        int row = (player.worldY + tileSize / 2) / tileSize;
         if (col < 0 || col >= maxScreenCol || row < 0 || row >= maxScreenRow) return;
 
         int type = tileManager.mapTileNumber[col][row];
